@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
-</p>
-
 # Web Privacy Defender
 Web Privacy Defender is a lightweight tool that protects your online identity by preventing WebRTC leaks, which can expose your real IP address, even when using a VPN. This extension ensures your IP remains hidden, adding an extra layer of privacy.
 <div align="center">
@@ -175,4 +171,13 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 If this project helps you browse more safely, consider giving it a star.
 
+</div>
+
+---
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="72" alt="Shriradhakrishnasharnam Informatics" />
+  <p><strong>An Initiative of Shriradhakrishnasharnam Informatics — Shriradhakrishna Software Ecosystem</strong><br/>
+  <span>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम • श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</span><br/>
+  <strong>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</strong></p>
 </div>
