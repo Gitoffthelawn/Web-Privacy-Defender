@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icons/shriradhakrishnasharnam-informatics-logo.svg" width="180" alt="Shriradhakrishnasharnam Informatics" />
+</p>
+
 # Web Privacy Defender
 Web Privacy Defender is a lightweight tool that protects your online identity by preventing WebRTC leaks, which can expose your real IP address, even when using a VPN. This extension ensures your IP remains hidden, adding an extra layer of privacy.
 <div align="center">
